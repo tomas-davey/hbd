@@ -1,0 +1,13 @@
+<!-- This is a placeholder file. Replace with actual audio content. -->
+<!-- 
+  To add your own audio:
+  1. Record or find an audio file (MP3, WAV, etc.)
+  2. Place it in the /public/audio/ directory
+  3. Update the mediaUrl in lib/rooms.ts for room5
+  
+  Example audio ideas:
+  - Record a voice message with a hidden word
+  - Add background music with audio cues
+  - Use reversed or pitch-shifted audio
+  - Include morse code or other audio puzzles
+-->
